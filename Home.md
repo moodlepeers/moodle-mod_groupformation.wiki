@@ -17,3 +17,12 @@ Welcome to the moodle-mod_groupformation wiki!
 
 Unzip the zip file in the “mod” folder of the Moodle directory and, if necessary, rename the folder to "groupformation". Then visit your Moodle server's Site Administration -> Notifications page and Upgrade Moodles database,  -- OR -- Go to Administration > Site Administration > Install add-ons to install the Groupformation module directly from your Moodle installation.
 
+# How to use the Groupformation Plugin (Admins/Teachers)
+
+In Moodle start the edit mode and create the Groupformation activity.
+
+(pic)
+
+Choose one of the three szenarios to open further options. Enter the maximum size or number of groups. You can include preknowledges which may be important for the activity. Depending on the szenario you choose, preknowledges will help to improve the matching of the groups.  
+
+
