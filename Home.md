@@ -24,12 +24,12 @@ In Moodle start the edit mode and create the Groupformation activity.
 
 (pic)
 
-Choose one of the three szenarios to open further options. 
-
-Enter the maximum size or number of groups. 
+Choose from three scenarios and enter the maximum size or number of groups. 
 
 You can include preknowledges which may be important for the activity. Depending on the szenario you have choosen, preknowledges will help to improve the matching of the groups.  
 
 After you done all the settings a questionnaire will be created. 
+
+When the students completed their questionnaire you can end the activity and start the groupformation algorithm.
 
 
