@@ -52,6 +52,12 @@ After the group formation succeeded you can see the preview of the groups and th
 
 Here you have a preview of the questionnaire. Your answers will not be saved. Because of your role as a tutor(or similar) you not taking participation in the group formation.
 
+## Change settings
+
+(pic)
+
+In the navigation side bar, which is usually to your right, you can adjust the settings. Some settings will be disabled, as soon as students started to complete the questionnaire. All settings which have no effect to the questionnaire would be still available. Those are for example the group size or number and the time period in which the questionnaire is available to the students.
+
 
 
 # How to use the Groupformation Plugin (Developers)
