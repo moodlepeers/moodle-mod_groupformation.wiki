@@ -2,7 +2,7 @@
 
 In Moodle start the edit mode and create the Groupformation activity.
 
-(pic)
+![Choose Moodle activity](https://github.com/jkonert/moodle-mod_groupformation/blob/documentation/auswahl.png)
 
 Choose one of the three scenarios and enter the maximum size or number of groups. 
 
